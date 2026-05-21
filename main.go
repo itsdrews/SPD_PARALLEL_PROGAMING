@@ -1,4 +1,13 @@
 // Alunos: Julio Cleiton Seabra Mendes & Victor Andrews Viana Rodrigues
+/*
+Inspirações para o código : 
+- MapReduce (Google) implementado de maneira simplificada para processar grande volumes de dados.
+- Concurrency in Go (Katherine Cox-Buday) que detalha o padrão Fan-out/Fan-in utilizado ao "espalhar" (Fan-out) as goroutines e "afunilar" ("Fan-in") nos canais.
+- Documentação Oficial da GoLang. "Do not communicate by sharing memory; instead, share memory by communicating." (Não comunique compartilhando memória; em vez disso, compartilhe memória se comunicando).
+
+
+
+*/
 package main
 
 import (
